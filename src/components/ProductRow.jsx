@@ -29,7 +29,7 @@ function ProductRow({ product, onEdit, onDelete }) {
               : "status-inactive"
           }`}
         >
-          {product.status === "active" ? "Đang bán" : "Ngừng bán"}
+          {product.status === "active" ? "Đang bày bán" : "Tạm ngưng bán"}
         </span>
       </td>
 
